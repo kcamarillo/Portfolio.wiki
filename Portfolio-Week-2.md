@@ -1,4 +1,5 @@
 Week of 8/27
+
 On Monday I was assigned to be in the software development group. I did not think I was
 going to get chosen for this group, solely because of my lack of experience in programming, as
 compared to the other people in this group. I am extremely happy I was chosen for software
@@ -8,20 +9,20 @@ to do things like create branches, switch between branches, and navigate though 
 our first day, I created a branch in the ‘contacts list’ repository with my name, email, phone
 number and favorite food.
 
-On Tuesday, with the help of my peers, I pushed the branch of my contact information I
+Tuesday, with the help of my peers, I pushed the branch of my contact information I
 created into GitHub and committed it so that it was on the site for everyone to access. I then
 began creating the basic pong game using the programs Atom, Notepad++, and Git Bash. I did
 this with the help of a Kivy Pong Game tutorial online. I read along with the tutorial as I copied
 the code it provided. I saw how each block of code I added affected the Pong game I was
 creating.
 
-On Wednesday, I finished the Pong game I had been working on. Using the same Kivy
+Wednesday, I finished the Pong game I had been working on. Using the same Kivy
 website, I followed a tutorial in creating a Paint app. Again, I saw how each block of code
 affected the app itself. Following these tutorials allowed me to be exposed to a lot of new
 information, but it has been hard retaining all of it because of how much new information I get
 each day.
 
-On Thursday, I was introduced to Raspberry Pi. Raspberry Pi is a computer that is used to
+Thursday, I was introduced to Raspberry Pi. Raspberry Pi is a computer that is used to
 teach computer programming. From what I have experienced, it runs essentially the same
 functions as the other computers we use in the Engineering Academy. On Friday, I was able to
 run the Pong game on the Raspberry Pi. Wade worked on my station and connected the joystick
