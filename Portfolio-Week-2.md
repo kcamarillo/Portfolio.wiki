@@ -7,6 +7,7 @@ learning programming. I was introduced to the very basics, like the commands use
 to do things like create branches, switch between branches, and navigate though directories. On
 our first day, I created a branch in the ‘contacts list’ repository with my name, email, phone
 number and favorite food.
+
 On Tuesday, with the help of my peers, I pushed the branch of my contact information I
 created into GitHub and committed it so that it was on the site for everyone to access. I then
 began creating the basic pong game using the programs Atom, Notepad++, and Git Bash. I did
