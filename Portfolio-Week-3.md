@@ -15,4 +15,4 @@ boards had six different slots for the potentiometers. I was able to finish two 
 
 I am still struggling to understand some of the coding that we do in the academy, but I am beginning
 to understand more by helping to solder and connect the boards to the robotic arms. Hopefully this week I
-learn more about how to code and the kind of coding we will be doing this year.
+learn more about how to code and the kind of coding we will be doing this year. (After working on the coding for a week, I have a better understanding of the languages and programs we use to code in the Dos Pueblos Engineering Academy.)
