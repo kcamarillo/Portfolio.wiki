@@ -13,7 +13,7 @@ potentiometers on these boards, which had specific orientations they had to be i
 the board. The board indicated the direction the potentiometer had to be in, which was helpful. Each of the
 boards had six different slots for the potentiometers. I was able to finish two boards on Friday.
 
-[[images/IMG_3216.JPG]]
+[[images/IMG_3216.jpg]]
 
 I am still struggling to understand some of the coding that we do in the academy, but I am beginning
 to understand more by helping to solder and connect the boards to the robotic arms. Hopefully this week I
