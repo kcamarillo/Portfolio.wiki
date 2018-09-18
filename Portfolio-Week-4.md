@@ -9,7 +9,7 @@ Wednesday, I worked along with the rest of the software programmers putting the 
 
 Thursday,
 
-[[images/678567saleae.jpg]]
+[[images/saleae.jpg]]
 Friday, 
 
 [[images/robotic_arm.JPG]]
