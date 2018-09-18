@@ -12,7 +12,7 @@ Thursday, Leo began playing around with the code, trying to fix the problems we 
 
 [[images/saleae.jpg]]
 
-Friday, Leo and I continued working on the robotic arm, troubleshooting specific features that were not working. Leo was able to figure out how the control the arm position slider on the bottom of the user interface. Troubleshooting is very valuable to programmers because it is easier for us to focus on one thing at a time over completing erasing the code and starting over. Below is a photo on the robotic arm with all of the wiring done.
+Friday, Leo and I continued working on the robotic arm, troubleshooting specific features that were not working. Leo was able to figure out how the control the arm position slider on the bottom of the user interface. Troubleshooting is very valuable to programmers because it is easier for us to focus on one thing at a time over completing erasing the code and starting over. Below is a photo of the robotic arm with all of the wiring done.
 
 [[images/robotic_arm.JPG]]
 
