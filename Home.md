@@ -5,3 +5,6 @@ This is where I will keep records of what I do each week in software development
 
 [Week Three: 9/4-9/7](https://github.com/kcamarillo/Portfolio/wiki/Portfolio-Week-3)
 
+[Week Four: 9/10-9/14](https://github.com/kcamarillo/Portfolio/wiki/Portfolio-Week-4)
+
+[Week Five: 9/17-9/21](https://github.com/kcamarillo/Portfolio/wiki/Portfolio-Week-5)
