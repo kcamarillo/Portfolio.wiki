@@ -1,4 +1,4 @@
-Week of: 9/10
+Week of 9/10
 
 Monday, I worked on soldering electrical boards. These were being creating for the robotic arms and perpetual motion projects. I put six potentiometers on the sides of the boards. During my second period of engineering, I had the opportunity to use the laser cutting machine to create a piece of railing for one of the perpetual motion projects. I learned the whole process of how to set up the laser cutter, as well as how to clean it up. The laser cutter was very intimidating at first, but Jasmine and I asked as many questions as we needed and recieved a lot of help. We also cut a small "flag" part for the perpetual motion machine, which we were able to do on our own after learning on the first part we cut. The material was used was 1/8" and 1/4" acrylic in red and black.
 
