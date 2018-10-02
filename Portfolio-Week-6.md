@@ -9,6 +9,6 @@ Wednesday, Mr. Harlow explained to me how we could fix the problem we were encou
 [[images6/slushExtension.jpg]]
 
 
-Although I was working on improving the slush engine boards for a majority of the time, Thursday my classmates asked me for help on taking apart the electric guitar exhibit. Taking this apart was frustrating because of how heavy it was to carry and how many screws we had to keep track of. Overall, I think taking the guitar apart to replace the motor was a good bonding experience with my peers (photo below), and I learned more about the different wires connecting to the hardwire of this project. We were able to communicate efficiently and we worked together to get the work done. 
+Although I was working on improving the slush engine boards for a majority of the time, Thursday my classmates asked me for help on taking apart the electric guitar exhibit. Taking this apart was frustrating because of how heavy it was to carry and how many screws we had to keep track of. Overall, I think taking the guitar apart to replace the motor was a good bonding experience with my peers (photo below), and I learned more about the different wires connecting to the hardwire of this project. We were able to communicate efficiently and we worked together to get our job done. 
 
 [[images6/guitar.jpg]]
