@@ -1,0 +1,1 @@
+Monday, I continued working with the Sparkfun Coin Reader.
