@@ -1,1 +1,5 @@
-Monday, I continued working with the Sparkfun Coin Reader.
+This week, I continued working with the Sparkfun coin reader. I made very little progress this week because I kept encountering different problems with the machine sending signal to the Arduino it was hooked up to. First, I tried playing with the code on the Arduino that was supposed to read the signals from the output pins of the coin reader, but there was no change on the outputs when I inserted coins. The serial monitor would show straight 1's while reading ports 2-7 on analogRead(), and not change at all when a coin was inserted.
+
+The same issue from last week resurfaced with the Arduino Mega board. On Tuesday, I had to replace the board yet again because the Surface Tablet was not recognizing the board, so I could not send code out to it. My Surface Tablet also began to act weird, and it shut off randomly about three times in one day.
+
+After Andy (a mentor) and I tried our best to fix this, we decided a Logic Analyzer would help. We plugged in the Logi
