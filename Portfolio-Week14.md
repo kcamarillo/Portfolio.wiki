@@ -3,3 +3,5 @@ Monday, I was able to speak to Ms. Woods about the project I was working on. She
 Tuesday, I read documents that I thought would help me. I refreshed myself on the Kivy Pong app and Paint app we created in the beginning of the year. I continued doing this Wednesday, and I found new important data that I could hopefully make use of when creating the user interface for the Tippy Maze. 
 
 Thursday, 
+
+[[images14/arduino top.jpg]]
