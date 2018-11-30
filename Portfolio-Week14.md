@@ -2,6 +2,7 @@ Monday, I was able to speak to Ms. Woods about the project I was working on. She
 
 Tuesday, I read documents that I thought would help me. I refreshed myself on the Kivy Pong app and Paint app we created in the beginning of the year. I continued doing this Wednesday, and I found new important data that I could hopefully make use of when creating the user interface for the Tippy Maze. 
 
-Thursday, I moved the coin acceptor to a
+Thursday, I moved the coin acceptor to a new Raspberry Pi that was attached to more power and more boards that would make it easier to connect to the stepper motors I needed for the user interface I would be creating. The new power plank had power for the stepper motors to function. Below is a photo of the Raspberry Pi set up that I moved to. 
 
 [[images14/rpitop.jpg]]
+
