@@ -1,3 +1,5 @@
+Week of 10/15
+
 Monday, we were each assigned files by Mr. Harlow that we had to clean out and comment on. I got two files, checkGPIO.py and checkSetGPIO.py. I was confused on where to edit the programs on, so I just chose to create Notepad++ files with the code and edit it that way. Below is a photo of the checkGPIO.py file on Notepad++.
 
 [[images9/code.jpg]]
