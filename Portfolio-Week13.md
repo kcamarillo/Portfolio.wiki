@@ -1,3 +1,5 @@
+Week of 11/13
+
 Tuesday, I continued watching videos on reading the serial port of the coin acceptor using a Raspberry Pi. I did not find many videos that would help, so I decided to hold off on finding videos and instead I began connecting the coin acceptor to the Raspberry Pi. To do this, we connected the “signal” output from the coin acceptor’s serial port and the “ground” pin from the parallel port on the coin acceptor to a FTDI basic Breakout, which converted the data into a USB, so we could plug it into the Raspberry Pi.
 
 Wednesday, I tried to figure out what program would allow me to read the data off of the coin acceptor. I opened the VNC viewer on my tablet but I could not connect to the Raspberry Pi. A mentor was helping me, but it took a long time for us to finally get the Pi to connect to the Surface Tablet. We finally got it to connect, but then the internet was not working on the Raspberry Pi. We ran the command “ipconfig” on the terminal on the Raspberry Pi and noticed that each time the internet went out, it was because there was an extra connection. By deleting this connection, the internet would begin working again.
