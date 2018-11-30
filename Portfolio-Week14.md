@@ -1,1 +1,1 @@
-hi
+Monday, I was able to speak to Ms. Woods about the project I was working on. She explained to me that the coin acceptor would be used in two different projects. Since I was finished working on the coin acceptor, she explained a new task for me to do. I was to create a user interface for the Tippy Maze project. The Tippy Maze had two stepper motors, one controlling the X-axis and one controlling the Y-axis of the maze. The purpose of the project was to get a gumball through the maze by tipping it certain ways.
