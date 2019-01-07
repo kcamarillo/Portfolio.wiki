@@ -30,3 +30,5 @@ This is where I will keep records of what I do each week in software development
 [Week Fifteen: 12/3-12/7](https://github.com/kcamarillo/Portfolio/wiki/Portfolio-Week15)
 
 [Week Sixteen: 12/10-12/14](https://github.com/kcamarillo/Portfolio/wiki/Portfolio-Week16)
+
+[Week Seventeen: 12/17-12/21](https://github.com/kcamarillo/Portfolio/wiki/Portfolio-Week17)
