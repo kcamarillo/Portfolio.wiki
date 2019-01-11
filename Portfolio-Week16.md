@@ -1,8 +1,12 @@
 Monday, I began working on getting familiar with the stepper motor. Various photos of the stepper motors I used this week are below. I used a piece of code I found in GitHub (simply_move.py) and uploaded it to PyCharm. I got an error saying "import slush: module 'slush' is not available" and I found that the project interpreter was not set as the Raspberry Pi so I got that error when I would run the code. I began getting a new error: "communication issues: check SPI configuration and cables" to try to fix this, we switched the image I was using to an old image of the Newton's Cradle project. This image was still not working with my Raspberry Pi, so Mr. Harlow made a new image for me to use that would be compatible to my Raspberry Pi.
 
+[[images16/motors.jpg]]
+
 Tuesday, Mr. Harlow taught me how to fix the error that said "channel already in use". In order to fix this, I added lines of code that would close spi and cleanup the GPIO state. After we fixed this, the error did not appear but the motor was not moving when prompted to. We connected a new motor to the project, in hopes that it would work. After attaching the new motor, we got a new error, and to fix this error we had to update the code in motor.py (located in /home/pi/slushengine/slush/) to match the same code on GitHub.
 
 Wednesday, I had the opportunity to present the Sand Table to small groups of kindergarteners from Laguna Blanca. It was really fun to interact with the children and explain the project in terms that they would understand. I explained the magnets in terms of magnets on the refrigerator at home, something they were familiar with. On my project, I noticed I was still getting the same "communication issues; check SPI configuration and cables" error. Mr. Harlow suggested that I switch out the multi-interface board, so I did that. When I ran my code, I got the same error, but I was able to run the motor test on the motor.
+
+[[images16/sandtable.jpg]]
 
 Thursday, I worked with Mr. Harlow to create a new directory for a new file of the motor test python script. We had to import pidev, because it was not found in my library. The command line we used to download the module was "sudo pip3 install -e ." At first, Mr. Harlow and I were downloading pidev into the wrong version of python and the same error kept popping up, until Wade asked if we were using "pip3" in the command prompt.
 
