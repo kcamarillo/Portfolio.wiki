@@ -2,7 +2,7 @@ Week of 12/17:
 
 Monday, we decided that it would be best if I tried using a new image on the Raspberry Pi. With the new image, I began to test the motor using simple_move.py instead of the motor test code written by Wade. I found that this code worked perfectly for the motor I was using. I was able to change the variables and make the motor move how I wanted it to. Below is a photo of the motor when I was testing it out.
 
-[[images17/tippymaze.jpg]]
+[[images17/tippymotor.jpg]]
 
 Tuesday, I tried using precise_move.py as my starting point for my code for the motors for Tippy Maze, but I found that this code would cause the motor to skip steps and move uncontrollably. I decided that since precise_move.py was not a good starting point for the code, I would use simple_move.py. I then created a new file, Tippy.py in a folder I created for the code for Tippy Maze. In this file, I copied simple_move.py and began to change it for what I was trying to do. My task was to be able to home to motor to a certain position after moving it a certain amount of steps either clockwise or counterclockwise.
 
