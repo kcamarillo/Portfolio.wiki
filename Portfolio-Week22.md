@@ -1,4 +1,9 @@
 Week of 2/4
 
+Monday, I began testing the motor and flat sensor using a smaller number of steps, for when the motor does not need to move the full six degrees. I have found that again, this concept is difficult when using the flat sensor because it has a large range of sensitivity. Because of this, the motor is 'triggered' at more points, which does not allow the home function to work properly. I found that when I try to move any less than 35 steps, the motor does not move enough to stop triggering the sensor, so the motor does not return to the correct home position, because as the sensor is already triggered, it is already "homed". I believe that once I have the cylindrical sensor, I will be able to surpass this problem with homing I am currently having with the flat sensor.
+
+Wednesday, tippy.py not working. spent a lot of time trying to see if something was missing/added that messedf with the functionality of the code. maybe sensor was plugged into wrong port. tried plugging it into new port (s2 to match m2) and it still did not work. Found out in the next few days the sensor was shorted. after plugging in sensor to new port, no script worked on the motor, it did not move.
+
+Friday, I asked Ms. Woods about the status of the mount for the stepper motor that I would be able to use with the cylindrical sensor. She informed me that it was just about done, so I began to disassemble the mount that the stepper motor I was currently using was on. I received the acrylic pieces I needed for the mount that would accommodate the new sensor, and I put it all together. I had hope that the new sensor would allow for the motor to move because it had not been working properly the last few days.
 [[images22/new sensor.jpg]]
 [[images22/new sensor side.jpg]]
