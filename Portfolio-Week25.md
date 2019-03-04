@@ -8,4 +8,4 @@ Thursday, I was able to ask Wade for help on the app. We tried updating Kivy to 
 
 Friday, Mr. Harlow told me that I would have to move all of the code from my old image to my new image. Wade advised me that the easiest way to do this would be to push my code into the Tippy Maze repository on GitHub, then pull the code onto my new image when it was ready. These were all familiar terms to me, so I was able to do it once my new image was ready. After that, I just continued on making the user interface function properly. Below is a photo of the main.py code for the UI.
 
-[[images25//tippyUI.png]]
+[[images25/tippyUI.png]]
