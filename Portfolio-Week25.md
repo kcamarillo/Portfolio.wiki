@@ -1,9 +1,9 @@
-Monday, -talked to woods -Use block sensor, might be easier -Added limit switches for a mechanical hard stop -Made the wires for them 
+Monday, I continued asking Ms. Woods various questions I had about the project. She told me that I should try using the block sensor because it might be easier for the homing and other functions I need for the Tippy Maze. During sixth period, Ms. Woods explained to me that we would be using limit switches for the project, which might make the coding more easy. She told me the limit switches would be used to create a mechanical hard stop for the project. For the rest of the period, I worked on creating the proper wires to hook up the limit switches to hook up to the Raspberry Pi.
 
-Tuesday, -made python script for limit switch, used elements from limit_switch.py and stepper.py
+Tuesday, I worked on getting familiar with the limit switches. I created a python script so that I could find the functions I would want to use for the actual code. I looked at different files, such as limit_switch.py and stepper.py to get ideas on what functions I could and could not use.
 
-Wednesday, - starting making Kivy app using the pong tutorial -error "unable to get a window, abort"
+Wednesday, I continued working on the Kivy app by following the Pong tutorial. I continued getting a similar error as I did last week: "Unable to get a window, abort." I continued researching this error but I could not find out why I was getting that error, because I had all of the dependencies needed.
 
-Thursday, -got help from Wade about window error -tried updating kivy, was not working pip3/pip -starting writing UI using raspberry pi common kivyprojects file
+Thursday, I was able to ask Wade for help on the app. We tried updating Kivy to the latest version, but we found that it was already updated. Wade discovered that the error was rooted in the pip/pip3 function, because it could not recognize itself in the command line. Mr. Harlow decided that it would be more useful for me to get a new image instead of trying to fix the old version of the image. He told me that Paul would need to finish setting up the new image on Friday, but that I could continue working on the user interface. I have been using the kivyprojects file to learn more about the basics of kivy apps.
 
-Friday, uploaded all code to github, switched images, downloaded code, worked on kivy app
+Friday, Mr. Harlow told me that I would have to move all of the code from my old image to my new image. Wade advised me that the easiest way to do this would be to push my code into the Tippy Maze repository on GitHub, then pull the code onto my new image when it was ready. These were all familiar terms to me, so I was able to do it once my new image was ready. After that, I just continued on making the user interface function properly.
