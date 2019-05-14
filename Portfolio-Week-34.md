@@ -6,4 +6,4 @@ Thursday, I transferred the code to its own python file and began to try for the
 
 Friday, I continued messing around with the candy release motor code to find a number that would work. After a long process of just watching the number of cycles vs number of jawbreakers released, I found that 77 worked the best. I think that the reason behind this is because of the ratio between the transmission and the motor is 77.1:1. Below is a photo of the transmission in the project.
 
-[[images34//transmission.jpg]]
+[[images34/transmission.jpg]]
